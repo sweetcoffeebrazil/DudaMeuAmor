@@ -1,0 +1,19 @@
+COMO PUBLICAR
+
+1. O site já está com as 8 fotos que você enviou.
+2. O arquivo principal é index.html.
+3. Para testar, abra index.html no navegador.
+4. Para colocar na internet, publique a pasta inteira em uma hospedagem gratuita de site estático.
+5. Depois de obter o endereço público, use esse endereço no QR Code.
+
+A sequência usada foi:
+1) foto1 — abertura
+2) foto2 — transição
+3) foto3 — sorriso
+4) foto4 — jeito
+5) foto5 — olhos
+6) foto6 — momento juntos
+7) foto7 — vocês
+8) foto8 — beijo/final da história
+
+A página foi feita para celular e usa apenas HTML, CSS e JavaScript, sem bibliotecas externas.
